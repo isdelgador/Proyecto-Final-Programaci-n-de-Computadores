@@ -49,7 +49,19 @@ void Registro(){
     }
 }
 
+bool Inicio_Sesion(){
+	string usuario, contrasena;
+	cout<<"Digite su usuario: "<<endl;
+	cin>>usuario;
+	
+	cout<<"Digite su contraseña: "<<endl;
+	cin>>contrasena;
+	
+	
+}
+
 int main (){
+	bool login=false;
     Registro();
     Registro();
         //Starting
